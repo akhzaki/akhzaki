@@ -88,6 +88,8 @@ Research interests:
 
 
 <div align="center">
+  
+[![GitHubCard](https://githubcard.com/akhzaki.svg)](https://githubcard.com/akhzaki/card?utm_source=github&utm_medium=readme)
 
 [![GitHubCard](https://githubcard.com/akhzaki.svg)](https://githubcard.com/akhzaki/card?utm_source=github&utm_medium=readme)
 </div>
