@@ -5,6 +5,7 @@
 ### SOFTWARE & SYSTEMS ENGINEER
 
 **Engineering Systems · Building Software · Exploring Artificial Intelligence**
+
 [![akhzaki's GitHubCard](https://githubcard.com/akhzaki.svg?d=ffckGr4-hPDc)](https://githubcard.com/akhzaki/card?utm_source=github&utm_medium=readme)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/amr-kh/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/akhzaki)
