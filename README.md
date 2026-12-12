@@ -1,84 +1,67 @@
-# Amr Khaled | Software & Systems Engineer
+# Amr Khaled
 
-### Building Software · Engineering Distributed Systems · Exploring Artificial Intelligence
+<div align="center">
 
-I'm a software and systems engineer based in Cairo, Egypt, with professional experience across FinTech, telecommunications, enterprise application support, integration engineering, and software development.
+### SOFTWARE & SYSTEMS ENGINEER
 
-My work focuses on understanding complex systems, solving engineering problems, building automation tools, and developing practical software solutions.
+**Engineering Systems · Building Software · Exploring Artificial Intelligence**
 
-I'm also pursuing postgraduate studies in Computer Science, specializing in Computer Vision, with research interests in AI, deep learning, and intelligent systems.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/amr-kh/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/akhzaki)
+
+</div>
 
 ---
 
-## 👨‍💻 Engineering Domains
+## 👨‍💻 About Me
 
-| Domain | Focus |
+I'm a multidisciplinary engineer working across software engineering, enterprise integration, distributed systems, and artificial intelligence.
+
+My interests combine practical engineering with research, particularly in Computer Vision and Deep Learning.
+
+- 🏗️ Enterprise software and integration engineering
+- ⚙️ Backend development and automation
+- ☁️ Distributed systems and infrastructure
+- 🔬 AI, Machine Learning and Computer Vision
+- 📚 Applied research and continuous learning
+
+---
+
+## 🧰 Technology Stack
+
+<div align="center">
+
+### Programming Languages
+
+[![My Skills](https://skillicons.dev/icons?i=java,python,js,kotlin,cpp)](https://skillicons.dev)
+
+### Backend & Databases
+
+[![My Skills](https://skillicons.dev/icons?i=spring,postgres,mysql,sqlite)](https://skillicons.dev)
+
+### Infrastructure & DevOps
+
+[![My Skills](https://skillicons.dev/icons?i=linux,docker,kubernetes,git,github,bash)](https://skillicons.dev)
+
+### AI & Research
+
+[![My Skills](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv)](https://skillicons.dev)
+
+</div>
+
+---
+
+## 🚀 Featured Engineering Projects
+
+| Project | Focus |
 |---|---|
-| Software Engineering | Java, Python, Spring Boot, APIs |
-| Enterprise Integration | IBM ACE, IBM MQ, WebSphere, REST, SOAP |
-| Distributed Systems | Microservices, messaging, observability |
-| Infrastructure | Linux, Docker, Kubernetes, OpenShift |
-| Databases | Oracle, PostgreSQL, SQL, PL/SQL |
-| Security | OAuth 2.0, JWT, API Security |
-| Artificial Intelligence | Machine Learning, Deep Learning, Computer Vision |
-| Production Engineering | Incident Management, RCA, Automation, Monitoring |
+| LogTrace | Enterprise transaction tracing |
+| ETIA | Distributed observability |
+| Wavelet Image Forensics | Digital image analysis |
+| Federated Object Detection | AI and federated learning |
+| Production Engineering Toolkit | Automation and diagnostics |
 
-## 🛠️ Technology Stack
-
-**Programming**
-- Java
-- Python
-- JavaScript
-- Kotlin
-- SQL
-
-**Backend & Integration**
-- Spring Boot
-- REST APIs
-- SOAP
-- IBM App Connect Enterprise
-- IBM MQ
-- jPOS / ISO-8583
-
-**Infrastructure & Systems**
-- Linux
-- Docker
-- Kubernetes
-- Red Hat OpenShift
-- IBM WebSphere
-- JBoss
-
-**Databases**
-- Oracle Database
-- PostgreSQL
-- SQLite
-- Qdrant
-
-**AI & Research**
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- Image Forensics
-- Object Detection
-- Federated Learning
-
----
-
-## 🚀 Selected Engineering Projects
-
-### LogTrace
-A Java-based transaction tracing tool designed to investigate transactions across multiple enterprise applications and production nodes using business identifiers.
-
-### ETIA – Distributed Infrastructure Platform
-A distributed platform for infrastructure monitoring, node observability, telemetry collection, and centralized monitoring.
-
-### Production Engineering Toolkit
-Utilities and documentation for application troubleshooting, Linux diagnostics, SQL investigation, API testing, and production incident analysis.
-
-### Computer Vision Research
-Research and experimental implementations involving image forensics, object detection, and machine learning.
-
-*Project descriptions represent work and portfolio areas; see the individual repositories for implementation status and available code.*
+*Portfolio projects are being documented and published progressively.*
 
 ---
 
@@ -86,44 +69,47 @@ Research and experimental implementations involving image forensics, object dete
 
 **Wavelet Transform-based Methods for Forensic Analysis of Digital Images**
 
-Journal of Advanced Research in Applied Sciences and Engineering Technology.
+Journal of Advanced Research in Applied Sciences and Engineering Technology, Volume 44, Issue 1 (2025), pages 46–54.
 
-- Volume: 44
-- Issue: 1
-- Pages: 46–54
-- Year: 2025
+[![DOI](https://img.shields.io/badge/Research-Read%20Publication-blue?style=for-the-badge)](https://doi.org/10.37934/araset.44.1.4654)
 
-DOI: [10.37934/araset.44.1.4654](https://doi.org/10.37934/araset.44.1.4654)
+Research interests:
 
-Research areas:
 - Digital Image Forensics
 - Discrete Wavelet Transform
-- Haar and Daubechies Wavelets
-- XGBoost and CatBoost
-- Manipulated Image Detection
-
-## 🎓 Education
-
-- MSc in Computer Science – Computer Vision, Arab Academy for Science, Technology and Maritime Transport (In Progress)
-- Professional Diploma in AI & Data Science – National Telecommunication Institute
-- Diploma in Machine Learning on Cloud – National Telecommunication Institute
-- BSc in Computer Science – Arab Academy for Science, Technology and Maritime Transport
-
-## 🎯 Current Interests
-
-- Artificial Intelligence and Computer Vision
-- Distributed and Scalable Systems
-- Software Architecture and Backend Engineering
-- Site Reliability Engineering
-- Infrastructure Observability
-- Intelligent Automation
-- Research and Applied Machine Learning
-
-## 🤝 Connect
-
-- LinkedIn: [Amr Khaled](https://www.linkedin.com/in/amr-kh/)
-- GitHub: [@akhzaki](https://github.com/akhzaki)
+- Machine Learning
+- Object Detection
+- Federated Learning
+- Domain Adaptation
 
 ---
 
-*Engineering practical solutions, exploring intelligent systems, and continuously learning.*
+## 📊 GitHub Statistics
+
+<div align="center">
+
+![GitHub contribution graph](https://ghchart.rshah.org/4093D1/akhzaki)
+
+</div>
+
+---
+
+## 🎓 Education
+
+- MSc Computer Science – Computer Vision (In Progress)
+- AI & Data Science Diploma
+- BSc Computer Science
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in collaborating on software engineering, distributed systems, AI, and Computer Vision projects.
+
+[LinkedIn](https://www.linkedin.com/in/amr-kh/) · [GitHub](https://github.com/akhzaki) · [Research Publication](https://doi.org/10.37934/araset.44.1.4654)
+
+<div align="center">
+
+*Building reliable systems. Exploring intelligent solutions.*
+
+</div>
