@@ -86,10 +86,10 @@ Research interests:
 
 ## 📊 GitHub Statistics
 
+
 <div align="center">
 
-![GitHub contribution graph](https://ghchart.rshah.org/4093D1/akhzaki)
-
+[![GitHubCard](https://githubcard.com/akhzaki.svg)](https://githubcard.com/akhzaki/card?utm_source=github&utm_medium=readme)
 </div>
 
 ---
