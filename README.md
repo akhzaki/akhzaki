@@ -93,9 +93,6 @@ Research interests:
 
 [![akhzaki's GitHubCard](https://githubcard.com/akhzaki.svg?d=ffckGr4-hPDc)](https://githubcard.com/akhzaki/card?utm_source=github&utm_medium=readme)
 
-[![GitHubCard](https://githubcard.com/akhzaki.svg)](https://githubcard.com/akhzaki/card?utm_source=github&utm_medium=readme)
-
-[![GitHubCard](https://githubcard.com/akhzaki.svg)](https://githubcard.com/akhzaki/card?utm_source=github&utm_medium=readme)
 </div>
 
 ---
